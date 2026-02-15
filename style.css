@@ -1,0 +1,23 @@
+.container{
+    width:80%;
+    margin:20px auto;
+}
+
+.row{
+    display:flex;
+}
+
+.box{
+    background:gold;
+    color:white;
+    text-align:center;
+    padding:20px 0;
+    margin:5px;
+}
+
+.w100{ width:100%; }
+.w50{ width:50%; }
+.w33{ width:33.33%; }
+.w25{ width:25%; }
+.w16{ width:16.66%; }
+.w12{ width:8.33%; }
